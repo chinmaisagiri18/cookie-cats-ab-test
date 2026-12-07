@@ -1,0 +1,187 @@
+{
+  "data_quality": {
+    "players": 90189,
+    "duplicate_userids": 0,
+    "null_cells": 0,
+    "unknown_versions": [],
+    "negative_rounds": 0,
+    "zero_round_players": 3994,
+    "retained_7_not_1": 3599,
+    "implausible_rounds": [
+      {
+        "userid": 6390605,
+        "version": "gate_30",
+        "sum_gamerounds": 49854
+      }
+    ]
+  },
+  "srm": {
+    "n_control": 44700,
+    "n_treatment": 45489,
+    "share_control": 0.49562585237667567,
+    "chi2": 6.9024049496058275,
+    "p_value": 0.008607987810836262
+  },
+  "srm_bound": {
+    "missing_players_assumed": 394,
+    "arm_filled": "gate_30",
+    "all_missing_retained": {
+      "diff": -0.015276755607549458,
+      "p_value": 4.499020384397956e-09,
+      "ci_low": -0.020381902212390286,
+      "ci_high": -0.01017160900270863
+    },
+    "none_missing_retained": {
+      "diff": -0.006539451309860195,
+      "p_value": 0.011309271885141945,
+      "ci_low": -0.011599626968888525,
+      "ci_high": -0.0014792756508318645
+    }
+  },
+  "primary": {
+    "metric": "retention_7",
+    "rate_control": 0.19020134228187918,
+    "rate_treatment": 0.18200004396667327,
+    "diff": -0.008201298315205913,
+    "relative_lift": -0.043119034896460164,
+    "z": -3.164358912748191,
+    "p_value": 0.001554249975614329,
+    "ci_low": -0.013281552418885545,
+    "ci_high": -0.0031210442115262808,
+    "bootstrap": {
+      "ci_low": -0.013167574548961676,
+      "ci_high": -0.0030912789447880393,
+      "share_below_zero": 0.9992
+    },
+    "bayes": {
+      "prob_treatment_better": 0.00084,
+      "expected_loss_choose_treatment": 0.008206715283542271,
+      "expected_loss_choose_control": 6.12395500713055e-07
+    },
+    "mde_80_power": 0.007322661887045199
+  },
+  "secondary": {
+    "retention_1": {
+      "rate_control": 0.4481879194630872,
+      "rate_treatment": 0.44228274967574577,
+      "diff": -0.005905169787341458,
+      "relative_lift": -0.01317565585974659,
+      "z": -1.7840862247974725,
+      "p_value": 0.07440965529691913,
+      "ci_low": -0.012392439449445217,
+      "ci_high": 0.0005820998747623016,
+      "bootstrap": {
+        "ci_low": -0.012309510662729756,
+        "ci_high": 0.0004298340951518286,
+        "share_below_zero": 0.9655
+      },
+      "bayes": {
+        "prob_treatment_better": 0.037055,
+        "expected_loss_choose_treatment": 0.0059650533759430845,
+        "expected_loss_choose_control": 4.913707605521766e-05
+      },
+      "mde_80_power": 0.009278960839226046
+    },
+    "sum_gamerounds": {
+      "mean_control": 51.342110561757536,
+      "mean_treatment": 51.29877552814966,
+      "median_control": 17.0,
+      "median_treatment": 16.0,
+      "bootstrap_mean": {
+        "diff": -0.04333503360787461,
+        "ci_low": -1.3608771467210283,
+        "ci_high": 1.2618515977323475
+      },
+      "mann_whitney": {
+        "u": 1009027049.5,
+        "p_value": 0.05089155279145376,
+        "prob_treatment_higher": 0.4962478198343482
+      },
+      "outliers_excluded": 1
+    }
+  },
+  "secondary_holm": {
+    "sum_gamerounds": {
+      "p_value": 0.05089155279145376,
+      "p_adjusted": 0.10178310558290753,
+      "significant": false
+    },
+    "retention_1": {
+      "p_value": 0.07440965529691913,
+      "p_adjusted": 0.10178310558290753,
+      "significant": false
+    }
+  },
+  "engagement_bands": [
+    {
+      "version": "gate_30",
+      "band": "0",
+      "players": 1937,
+      "retention_7": 0.008260196179659268,
+      "share": 0.043333333333333335
+    },
+    {
+      "version": "gate_30",
+      "band": "1-29",
+      "players": 26107,
+      "retention_7": 0.045121997931589226,
+      "share": 0.5840492170022371
+    },
+    {
+      "version": "gate_30",
+      "band": "30-39",
+      "players": 3090,
+      "retention_7": 0.15728155339805824,
+      "share": 0.0691275167785235
+    },
+    {
+      "version": "gate_30",
+      "band": "40-99",
+      "players": 7398,
+      "retention_7": 0.32900783995674504,
+      "share": 0.16550335570469799
+    },
+    {
+      "version": "gate_30",
+      "band": "100+",
+      "players": 6168,
+      "retention_7": 0.711413748378729,
+      "share": 0.13798657718120805
+    },
+    {
+      "version": "gate_40",
+      "band": "0",
+      "players": 2057,
+      "retention_7": 0.006319883325230919,
+      "share": 0.04521972344962518
+    },
+    {
+      "version": "gate_40",
+      "band": "1-29",
+      "players": 26819,
+      "retention_7": 0.041836011782691376,
+      "share": 0.5895711051023325
+    },
+    {
+      "version": "gate_40",
+      "band": "30-39",
+      "players": 2786,
+      "retention_7": 0.1568557071069634,
+      "share": 0.06124557585350304
+    },
+    {
+      "version": "gate_40",
+      "band": "40-99",
+      "players": 7479,
+      "retention_7": 0.2938895574274636,
+      "share": 0.1644133746620062
+    },
+    {
+      "version": "gate_40",
+      "band": "100+",
+      "players": 6348,
+      "retention_7": 0.7103024574669187,
+      "share": 0.13955022093253314
+    }
+  ]
+}

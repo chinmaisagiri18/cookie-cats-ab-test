@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+requests>=2.31
+duckdb>=1.0
+sqlglot>=25
+pytest>=8
+# for `make bigquery` only:
+# google-cloud-bigquery>=3.20
