@@ -1,5 +1,7 @@
 # Cookie Cats A/B test: does a later gate keep more players?
 
+**Live dashboard:** [Tableau Public](https://public.tableau.com/views/Cookie_Cats_AB_Test/CookieCatsABTest)
+
 In the mobile puzzle game Cookie Cats, players hit a **gate** that makes them wait or pay before they continue.
 The studio tested moving the first gate from **level 30 (control)** to **level 40 (treatment)** with 90,189 new players.
 
